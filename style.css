@@ -1,0 +1,70 @@
+/* الأنماط الافتراضية - الثيم الفاتح (Light Mode) */
+:root {
+    --background-color: #f4f4f4; /* خلفية خفيفة */
+    --text-color: #333;         /* نص داكن */
+    --header-footer-bg: #fff;  /* خلفية رأس وتذييل فاتحة */
+    --content-box-bg: #eee;    /* خلفية صندوق المحتوى */
+    --button-bg: #007bff;      /* خلفية الزر */
+    --button-text: #fff;       /* نص الزر */
+}
+
+/* الأنماط الخاصة بالثيم الداكن (Dark Mode) */
+body.dark-theme {
+    --background-color: #1a1a1a;
+    --text-color: #f4f4f4;
+    --header-footer-bg: #333;
+    --content-box-bg: #444;
+    --button-bg: #00aaff;
+    --button-text: #1a1a1a;
+}
+
+/* الأنماط العامة للصفحة */
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s; /* لتأثير انتقال سلس */
+    text-align: right; /* لمحاذاة النص إلى اليمين (مناسب للغة العربية) */
+    direction: rtl;    /* لاتجاه النص من اليمين إلى اليسار */
+}
+
+header, footer {
+    background-color: var(--header-footer-bg);
+    color: var(--text-color);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main {
+    padding: 20px;
+    min-height: 70vh;
+}
+
+.content-box {
+    background-color: var(--content-box-bg);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: var(--text-color);
+    transition: background-color 0.3s;
+}
+
+/* أنماط زر تبديل الثيم */
+#theme-toggle {
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#theme-toggle:hover {
+    opacity: 0.9;
+}
